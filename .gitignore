@@ -1,0 +1,4 @@
+data/raw/
+data/processed/*.npz
+.ipynb_checkpoints/
+__pycache__/

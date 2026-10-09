@@ -1,0 +1,27 @@
+{
+  "random_state": 42,
+  "cnn_window_shape": [
+    6,
+    128
+  ],
+  "sampling_rate_hz": 50,
+  "window_duration_seconds": 2.56,
+  "window_overlap_percent": 50,
+  "validation_subjects": [
+    3,
+    15,
+    16,
+    21,
+    22
+  ],
+  "missing_or_infinite_values": 0,
+  "label_encoding": {
+    "WALKING": 0,
+    "WALKING_UPSTAIRS": 1,
+    "WALKING_DOWNSTAIRS": 2,
+    "SITTING": 3,
+    "STANDING": 4,
+    "LAYING": 5
+  },
+  "normalization": "Per-channel z-score fitted on training subjects only"
+}
