@@ -1,6 +1,6 @@
 # Human Activity Recognition Project
 
-Student: Luis Garcia
+Students: Luis Garcia and Sahib Kullar
 
 This project compares a random forest using UCI's 561 engineered features with temporal 1D CNNs trained on six-channel sensor windows.
 
